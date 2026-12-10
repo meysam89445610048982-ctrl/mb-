@@ -1,0 +1,8 @@
+{
+  "name": "رواق | استودیو معماری و طراحی فضا",
+  "description": "استودیو معماری معاصر رواق؛ طراحی فضاهای مسکونی، فرهنگی و مرمت بناهای تاریخی با تمرکز بر نور، مصالح بومی و اقلیم ایران.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
